@@ -1,0 +1,9 @@
+{
+  "name": "auto-repo-mggsu0fx-17",
+  "description": "A simple PHP project",
+  "type": "project",
+  "license": "MIT",
+  "require": {
+    "php": ">=7.4"
+  }
+}
